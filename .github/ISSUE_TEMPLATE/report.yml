@@ -1,0 +1,27 @@
+name: Merge report
+description: Share a reproducible case or feedback from an integration.
+title: "[Form Rebase] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Use synthetic data and remove secrets, names and production identifiers.
+  - type: input
+    id: version
+    attributes:
+      label: Library version and environment
+      placeholder: "0.1.0, React 19, React Hook Form 7.95, Chrome"
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What did you try?
+      description: Include synthetic base, local and remote rows and the ID function when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true
